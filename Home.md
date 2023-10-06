@@ -24,7 +24,7 @@
 </table>
 
 # Part 2: Preparation
-* [Product Backlog]()
+* [Product Backlog](https://github.com/CMPUT301F23T17/SweetHome/wiki/Product-Backlog-Part-2)
 * [User Interface Mockup]()
 * [Storyboard Sequences]()
 * [Object-Oriented Analysis]()
