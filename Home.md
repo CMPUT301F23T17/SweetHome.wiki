@@ -23,7 +23,7 @@
   </tbody>
 </table>
 
-# Part 2
+# Part 2: Preparation
 * [Product Backlog]()
 * [User Interface Mockup]()
 * [Storyboard Sequences]()
