@@ -5,7 +5,7 @@
 
 ### Items
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Assignment|
-|:------------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
+|:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
 | US 01.01.01 |As an owner, I want to add an item to my items, with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, and comment.            |            |MEDIUM|Incomplete|          |
 | US 01.02.01 |As an owner, I want to view an item and its details.                                |           |   |Incomplete|          |
 | US 01.03.01 |As an owner, I want to edit the details of an item.                                 |           |   |Incomplete|          |
