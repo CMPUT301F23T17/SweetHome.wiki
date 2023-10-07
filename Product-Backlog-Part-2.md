@@ -1,6 +1,7 @@
-#### Total Story Points:
+#### 1 Story Point = 3 hours
+#### Total Story Points: 63
 #### Story Points Completed: 0
-#### Story Points Remaining:
+#### Story Points Remaining: 63
 
 
 ### Items
@@ -41,8 +42,8 @@
 ### Scanning
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Checkpoint|
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
-| US 05.01.01 |As an owner, I want help to specify the serial number for an item by automatically identifying the number from an image taken by the camera.                                        |           ||Incomplete|          |
-| US 05.02.01 |As an owner, I want help to specify the description for an item by automatically identifying the product barcode from an image taken by the camera and using associated product information.       |      4     | HIGH  |Incomplete|    F      |
+| US 05.01.01 |As an owner, I want help to specify the serial number for an item by automatically identifying the number from an image taken by the camera.                                        |      4     |HIGH|Incomplete|     F     |
+| US 05.02.01 |As an owner, I want help to specify the description for an item by automatically identifying the product barcode from an image taken by the camera and using associated product information.       |      6     | HIGH  |Incomplete|    F      |
 
 ### User Profile
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Checkpoint|
