@@ -7,10 +7,10 @@
 ### Items
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Checkpoint|
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
-| US 01.01.01 |As an owner, I want to add an item to my items, with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, and comment.            |      2     |LOW|Incomplete|  Half-way      |
-| US 01.02.01 |As an owner, I want to view an item and its details.                                |      1     | LOW  |Incomplete|  Half-way        |
-| US 01.03.01 |As an owner, I want to edit the details of an item.                                 |      1     | LOW  |Incomplete|    Half-way      |
-| US 01.04.01 |As an owner, I want to delete an item.                                              |      1     | LOW  |Incomplete|   Half-way       |
+| US 01.01.01 |As an owner, I want to add an item to my items, with a date of purchase or acquisition, brief description, make, model, serial number (if applicable), estimated value, and comment.            |      2     |LOW|Incomplete|  H      |
+| US 01.02.01 |As an owner, I want to view an item and its details.                                |      1     | LOW  |Incomplete|  H        |
+| US 01.03.01 |As an owner, I want to edit the details of an item.                                 |      1     | LOW  |Incomplete|    H      |
+| US 01.04.01 |As an owner, I want to delete an item.                                              |      1     | LOW  |Incomplete|   H      |
 
 ### List of Items
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Checkpoint|
