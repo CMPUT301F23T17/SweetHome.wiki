@@ -47,5 +47,5 @@
 ### User Profile
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Checkpoint|
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
-| [US 06.01.01](https://github.com/CMPUT301F23T17/SweetHome/issues/22) |As a user, I want a profile with a unique username.             |     3      | HIGH  |Incomplete|    H      |
+| [US 06.01.01](https://github.com/CMPUT301F23T17/SweetHome/issues/22) |As a user, I want a profile with a unique username.             |     3      | HIGH  |Incomplete|    F      |
 
