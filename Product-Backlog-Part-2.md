@@ -1,7 +1,6 @@
-#### 1 Story Point = 2-3 hours
-#### Total Story Points: 63
+#### Total Story Points: 83
 #### Story Points Completed: 0
-#### Story Points Remaining: 63
+#### Story Points Remaining: 8[US 01.01.01](https://github.com/CMPUT301F23T17/SweetHome/issues/1)3
 
 
 ### Items
