@@ -27,6 +27,6 @@
 * [Product Backlog](https://github.com/CMPUT301F23T17/SweetHome/wiki/Product-Backlog-Part-2)
 * [User Interface Mockups](https://github.com/CMPUT301F23T17/SweetHome/wiki/UI-Mockups-Part-2)
 * [Storyboard Sequences](https://github.com/CMPUT301F23T17/SweetHome/wiki/Storyboard-Sequences-Part-2)
-* [CRC Cards]()
+* [CRC Cards](https://github.com/CMPUT301F23T17/SweetHome/wiki/CRC-cards)
 
 
