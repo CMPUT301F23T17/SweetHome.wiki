@@ -25,8 +25,8 @@
 
 # Part 2: Preparation
 * [Product Backlog](https://github.com/CMPUT301F23T17/SweetHome/wiki/Product-Backlog-Part-2)
-* [User Interface Mockup]()
-* [Storyboard Sequences]()
-* [Object-Oriented Analysis]()
+* [User Interface Mockups](https://github.com/CMPUT301F23T17/SweetHome/wiki/UI-Mockups-Part-2)
+* [Storyboard Sequences](https://github.com/CMPUT301F23T17/SweetHome/wiki/Storyboard-Sequences-Part-2)
+* [CRC Cards]()
 
 
