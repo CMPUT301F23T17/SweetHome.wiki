@@ -12,7 +12,7 @@
 
 # Boundaries (with embedded Controller methods):
 
-![MainActivity](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/007ef8d6-2902-4073-bb10-249a8d278c67)
+![MainActivity](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/b23379f5-25a4-4945-b65a-6f6f16ad3d09)
 
 
 ![SignUpActivity](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/aa2a128a-6301-41dd-9a7c-ca507a74149d)
