@@ -3,7 +3,7 @@
 ![Item](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/b8153728-17fd-4918-86cf-9a7d1f22872a)
 
 
-![Tag](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/b70e12bc-259c-47b3-b837-26f0b1d5356e)
+![Tag](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/5b3f86d3-ca32-4c87-9ff1-e4b4298ce755)
 
 
 ![User](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/1f952e7b-2ddd-4652-bade-ff4855b1ef84)
