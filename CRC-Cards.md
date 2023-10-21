@@ -6,7 +6,7 @@
 ![Tag](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/5b3f86d3-ca32-4c87-9ff1-e4b4298ce755)
 
 
-![User](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/1f952e7b-2ddd-4652-bade-ff4855b1ef84)
+![User](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/50574737-676e-4195-85d3-a8d90b5a54ed)
 
 
 
