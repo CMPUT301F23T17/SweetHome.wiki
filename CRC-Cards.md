@@ -33,7 +33,7 @@
 ![ScanningBarCodeActivity](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/9cf57096-3781-4a35-8de1-f84a9facb7ec)
 
 
-![ScanningSerialNumberActivity](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/8699e184-9a65-4a27-838c-d940d4e5b4c4)
+<img width="851" alt="ScanningSerialNumberActivity" src="https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/1457fe6c-cea3-4b20-a180-29eed22f12b9">
 
 
 ![CreateTagsFragment](https://github.com/CMPUT301F23T17/SweetHome/assets/87828913/f9c1500d-1edf-45bb-9c3e-3b487d482cf1)
