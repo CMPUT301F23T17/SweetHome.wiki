@@ -29,4 +29,10 @@
 * [Storyboard Sequences](https://github.com/CMPUT301F23T17/SweetHome/wiki/Storyboard-Sequences-Part-2)
 * [CRC Cards](https://github.com/CMPUT301F23T17/SweetHome/wiki/CRC-cards)
 
+# Part 3: Half-way Checkpoint
+* [Product Backlog](https://github.com/CMPUT301F23T17/SweetHome/wiki/Product-Backlog-Part-3)
+* [User Interface Mockups](https://github.com/CMPUT301F23T17/SweetHome/wiki/User-Interface-Mockups-Part-3)
+* [Storyboard Sequences](https://github.com/CMPUT301F23T17/SweetHome/wiki/Storyboard-Sequences-Part-3)
+* [UML]()
+
 
