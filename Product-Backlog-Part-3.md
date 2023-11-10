@@ -34,8 +34,8 @@
 ### Photographs
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Checkpoint|
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
-| [US 04.01.01](https://github.com/CMPUT301F23T17/SweetHome/issues/17) |As an owner, I want to take photos using the camera from the app, and attach one or more photographs to an item of mine.           | 7          | MEDIUM  |Incomplete|     F     |
-| [US 04.02.01](https://github.com/CMPUT301F23T17/SweetHome/issues/18) |As an owner, I want to use photos from my photo gallery, and attach one or more photographs to an item of mine                             |     7      |MEDIUM|Incomplete|     F     |
+| [US 04.01.01](https://github.com/CMPUT301F23T17/SweetHome/issues/17) |As an owner, I want to take photos using the camera from the app, and attach one or more photographs to an item of mine.           | 7          | MEDIUM  |Complete|     H     |
+| [US 04.02.01](https://github.com/CMPUT301F23T17/SweetHome/issues/18) |As an owner, I want to use photos from my photo gallery, and attach one or more photographs to an item of mine                             |     7      |MEDIUM|Complete|     H     |
 | [US 04.03.01](https://github.com/CMPUT301F23T17/SweetHome/issues/19) |As an owner, I want to delete an attached photograph for an item of mine.                     |     4      | MEDIUM  |Incomplete|  F        |
 
 ### Scanning
