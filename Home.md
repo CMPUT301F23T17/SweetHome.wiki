@@ -33,6 +33,6 @@
 * [Product Backlog](https://github.com/CMPUT301F23T17/SweetHome/wiki/Product-Backlog-Part-3)
 * [User Interface Mockups](https://github.com/CMPUT301F23T17/SweetHome/wiki/User-Interface-Mockups-Part-3)
 * [Storyboard Sequences](https://github.com/CMPUT301F23T17/SweetHome/wiki/Storyboard-Sequences-Part-3)
-* [UML]()
+* [UML](https://github.com/CMPUT301F23T17/SweetHome/wiki/UML-Part-3)
 
 
