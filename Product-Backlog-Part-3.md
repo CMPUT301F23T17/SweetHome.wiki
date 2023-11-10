@@ -26,7 +26,7 @@
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Checkpoint|
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
 | [US 03.01.01](https://github.com/CMPUT301F23T17/SweetHome/issues/12) |As an owner, I want to define tags that can be used to categorize items. |     4     | HIGH |Incomplete|     F     |  
-| [US 03.02.01](https://github.com/CMPUT301F23T17/SweetHome/issues/13) |As an owner, I want to specify one or more tags for an item.|     2      | MEDIUM |Incomplete|     F     |
+| [US 03.02.01](https://github.com/CMPUT301F23T17/SweetHome/issues/13) |As an owner, I want to specify one or more tags for an item.|     2      | MEDIUM |Complete|     F     |
 | [US 03.03.01](https://github.com/CMPUT301F23T17/SweetHome/issues/14) |As an owner, I want to select items from the list of items and apply one or more tags to the selected items.      |     5      | HIGH |Incomplete|    F      |
 | [US 03.04.01](https://github.com/CMPUT301F23T17/SweetHome/issues/15) |As an owner, I want to sort the list of items by tags.|     3      | MEDIUM |Incomplete|     F     |
 | [US 03.05.01](https://github.com/CMPUT301F23T17/SweetHome/issues/16) |As an owner, I want to filter the list of items by tags.      |     3      | MEDIUM |Incomplete|    F      |
