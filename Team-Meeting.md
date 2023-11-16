@@ -1,3 +1,11 @@
+**Saturday, 21 October 2023**   
+During the meeting: 
+1. Review part 2
+2. Decide what we have to do for part 3
+3. Set up our android project and discuss the structure of our app. Push to GitHub.
+
+Tasks for the next day:
+* Divide user stories
 
 
 **Friday, 20 October 2023**   
@@ -9,7 +17,9 @@ Tasks for the next day:
 
 **Tuesday, 17 October 2023**          
 During the meeting: 
-1. Go over project part 2 with the TA, go over the figma file and started creating empty view for the project 
+1. Go over project part 2 with the TA
+2. Go over the figma file 
+3. Create empty view for the project 
      
 Tasks for the next day:      
 * Beylul, Paul: Finish Product BackLog
