@@ -35,4 +35,9 @@
 * [Storyboard Sequences](https://github.com/CMPUT301F23T17/SweetHome/wiki/Storyboard-Sequences-Part-3)
 * [UML](https://github.com/CMPUT301F23T17/SweetHome/wiki/UML-Part-3)
 
+# Part 3: Final Checkpoint
+* [Product Backlog](https://github.com/CMPUT301F23T17/SweetHome/wiki/Product-Backlog-Part-4)
+* [User Interface Mockups](https://github.com/CMPUT301F23T17/SweetHome/wiki/User-Interface-Mockups-Part-4)
+* [Storyboard Sequences](https://github.com/CMPUT301F23T17/SweetHome/wiki/Storyboard-Sequences-Part-4)
+* [UML](https://github.com/CMPUT301F23T17/SweetHome/wiki/UML-Part-4)
 
