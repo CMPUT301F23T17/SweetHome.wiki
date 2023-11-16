@@ -22,6 +22,10 @@
     </tr>
   </tbody>
 </table>
+# Management Center
+* [Team Meeting Notes/Sprint reviews](https://github.com/CMPUT301F23T17/SweetHome/wiki/Team-Meeting)
+
+
 
 # Part 2: Preparation
 * [Product Backlog](https://github.com/CMPUT301F23T17/SweetHome/wiki/Product-Backlog-Part-2)
