@@ -1,3 +1,38 @@
+**Thursday, 26 October 2023**   
+During the meeting: 
+1. Determine the workflow of the user stories
+2. Assign tasks to members
+3. Started on the UML
+4. Set up database
+
+Tasks for the next day:
+* Beylul, Rafid: List of items, FIlter item BackEnd
+* Paul, Evelyn: Delete items, Filter item UI
+* Julia, Binh: Add item, Add tags
+
+
+**Thursday, 26 October 2023**   
+During the meeting: 
+1. Determine the workflow of the user stories
+2. Assign tasks to members
+3. Started on the UML
+4. Set up database
+
+Tasks for the next day:
+* Beylul, Rafid: List of items, FIlter item BackEnd
+* Paul, Evelyn: Delete items, Filter item UI
+* Julia, Binh: Add item, Add tags
+
+
+**Tuesday, 24 October 2023**   
+During the meeting: 
+1. Do sprint reviews with TA
+2. Discuss what to do in the next meeting 
+
+Tasks for the next day:
+* Assign user stories to members
+
+
 **Saturday, 21 October 2023**   
 During the meeting: 
 1. Review part 2
