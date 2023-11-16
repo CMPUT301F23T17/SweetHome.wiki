@@ -23,10 +23,6 @@
   </tbody>
 </table>
 
-
-# Management Center
-* [Team Meeting Notes/Sprint reviews](https://github.com/CMPUT301F23T17/SweetHome/wiki/Team-Meeting)
-
 # Part 2: Preparation
 * [Product Backlog](https://github.com/CMPUT301F23T17/SweetHome/wiki/Product-Backlog-Part-2)
 * [User Interface Mockups](https://github.com/CMPUT301F23T17/SweetHome/wiki/User-Interface-Mockups-Part-2)
@@ -44,4 +40,9 @@
 * [User Interface Mockups](https://github.com/CMPUT301F23T17/SweetHome/wiki/User-Interface-Mockups-Part-4)
 * [Storyboard Sequences](https://github.com/CMPUT301F23T17/SweetHome/wiki/Storyboard-Sequences-Part-4)
 * [UML](https://github.com/CMPUT301F23T17/SweetHome/wiki/UML-Part-4)
+
+
+
+# Management Center
+* [Team Meeting Notes/Sprint reviews](https://github.com/CMPUT301F23T17/SweetHome/wiki/Team-Meeting)
 
