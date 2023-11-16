@@ -3,6 +3,7 @@
 **Friday, 20 October 2023**   
 During the meeting: 
 1. Go over project part 2 before submitting      
+
 Tasks for the next day:
 * Look at project part 3
 
