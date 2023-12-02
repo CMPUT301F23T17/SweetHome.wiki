@@ -1,1 +1,1 @@
-![UI Mockups](https://github.com/CMPUT301F23T17/SweetHome/assets/36658527/962e62c0-b045-4b8a-92d1-fe46ad8de106)
+![UI Mockups](https://github.com/CMPUT301F23T17/SweetHome/assets/36658527/25125c4c-3bd9-4232-9df6-d48c81609a54)
