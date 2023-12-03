@@ -41,7 +41,7 @@
 ### Scanning
 |User Story ID| Description                                                                        |Story Points|Risk  |Status    |Checkpoint|
 |:-----------:|:---------------------------------------------------------------------------------- |:----------:|:----:|:--------:|:--------:|
-| [US 05.01.01](https://github.com/CMPUT301F23T17/SweetHome/issues/20) |As an owner, I want help to specify the serial number for an item by automatically identifying the number from an image taken by the camera.                                        |     8      |HIGH|Incomplete|     F     |
+| [US 05.01.01](https://github.com/CMPUT301F23T17/SweetHome/issues/20) |As an owner, I want help to specify the serial number for an item by automatically identifying the number from an image taken by the camera.                                        |     8      |HIGH|Complete|     F     |
 | [US 05.02.01](https://github.com/CMPUT301F23T17/SweetHome/issues/21) |As an owner, I want help to specify the description for an item by automatically identifying the product barcode from an image taken by the camera and using associated product information.       |      7     | HIGH  |Complete|    F      |
 
 ### User Profile
