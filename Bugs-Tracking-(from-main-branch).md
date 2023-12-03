@@ -30,7 +30,7 @@ Status: fixed.
 Debuggers: Binh.
 Solution: set max lengths for them.
 
-***BugID: #05**
+### BugID: #05
 
 Found on: Dec/01/2023
 Description: Username becomes null when the app loses internet connection.
