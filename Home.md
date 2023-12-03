@@ -46,3 +46,4 @@
 # Management Center
 * [Meeting minutes](https://github.com/CMPUT301F23T17/SweetHome/wiki/Meeting-Minutes)
 * [Bugs tracking](https://github.com/CMPUT301F23T17/SweetHome/wiki/Bugs-Tracking-(from-main-branch))
+* [Backups for main](https://drive.google.com/drive/u/0/folders/1wNCw4cvts4Z7ZTevRQ4u1qy_yzhUtlCs)
