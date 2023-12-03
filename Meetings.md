@@ -17,6 +17,7 @@ Agenda 1: Task Updates
 
 To-Dos:
 * Rehearsal on Dec 4 at 5pm in our lab room.
+
 +--------------------------------------------------------------------------+
 
 +--------------------------------------------------------------------------+
@@ -47,6 +48,7 @@ To-Dos:
 * Get user stories done by Tuesday, Dec 28
 * Get everything done by Dec 1 (user stories, javadoc, uml, mockups)
 * Get presentation done by Dec 3, Sunday
+
 +--------------------------------------------------------------------------+
 
 +--------------------------------------------------------------------------+
@@ -63,6 +65,7 @@ Agenda 1: Task Updates
 
 To Do: 
 * Send the source links to Beylul
+
 +--------------------------------------------------------------------------+
 
 +--------------------------------------------------------------------------+
@@ -78,6 +81,7 @@ Agenda 1: Task Updates
 * Beylul and Ahnaf - Draft on Homepage. Work on whole homepage.
 To Do: 
 * Working on a single adapter slider
+
 +--------------------------------------------------------------------------+
 
 +--------------------------------------------------------------------------+
@@ -100,6 +104,7 @@ Agenda 2: Set up database
 Agenda 3: To-do
 * Assign tasks to team members
 * Order of completion: #1 and #5 -> #6 -> #2 -> #3 -> #4 -> #7
+
 +--------------------------------------------------------------------------+
 
 +--------------------------------------------------------------------------+
@@ -131,6 +136,7 @@ Agenda 2: Timeline and Target Milestones
 * UML: Done halfway by tuesday, finish by friday (Everyone contributes, go through CRC cards)
 * Test Cases: Week of Oct 31
 * Working Prototype: By Nov 7
+
 +--------------------------------------------------------------------------+
 
 +--------------------------------------------------------------------------+
@@ -164,4 +170,5 @@ Agenda 4: UI Mockups & Storyboard Sequencing
 Agenda 5: CRC Cards
 * How should we create the cards? Google Spreadsheet, Google Docs, Trello, physical index cards? Diagrams.net by Tuesday.
 * Create the cards.
+
 +--------------------------------------------------------------------------+
