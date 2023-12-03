@@ -44,4 +44,4 @@
 
 
 # Management Center
-* [Meeting minutes](https://github.com/CMPUT301F23T17/SweetHome/wiki/Meetings)
+* [Meeting minutes](https://github.com/CMPUT301F23T17/SweetHome/wiki/Meeting-Minutes)
