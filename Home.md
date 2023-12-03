@@ -45,3 +45,4 @@
 
 # Management Center
 * [Meeting minutes](https://github.com/CMPUT301F23T17/SweetHome/wiki/Meeting-Minutes)
+* [Bugs tracking](https://github.com/CMPUT301F23T17/SweetHome/wiki/Bugs-Tracking-(from-main-branch))
