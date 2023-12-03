@@ -44,5 +44,4 @@
 
 
 # Management Center
-* [Team Meeting Notes/Sprint reviews](https://github.com/CMPUT301F23T17/SweetHome/wiki/Team-Meeting)
-
+* [Meeting minutes](https://github.com/CMPUT301F23T17/SweetHome/wiki/Meetings)
