@@ -1,6 +1,6 @@
 #### Total Story Points: 83
-#### Story Points Completed: 0
-#### Story Points Remaining: 83
+#### Story Points Completed: 83
+#### Story Points Remaining: 0
 
 
 ### Items
